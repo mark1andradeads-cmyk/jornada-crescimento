@@ -1,0 +1,104 @@
+[
+  {
+    "id": "fase-1",
+    "order": 1,
+    "name": "Adaptação",
+    "ageRange": "0 – 1 mês",
+    "ageDaysMin": 0,
+    "ageDaysMax": 30,
+    "illustration": "newborn",
+    "summary": "Seu bebê acabou de chegar ao mundo e está se adaptando a uma vida fora do útero. Tudo é novo: a luz, o som, o toque, a gravidade. É normal que ele passe a maior parte do tempo dormindo — isso é o sistema nervoso em pleno desenvolvimento. Nessa fase, você é o ambiente mais seguro que ele conhece.",
+    "parentInfo": [
+      "O recém-nascido dorme de 16 a 18 horas por dia, em ciclos curtos de 2 a 3 horas.",
+      "A comunicação acontece quase que exclusivamente pelo choro, que pode indicar fome, desconforto, frio ou necessidade de contato.",
+      "Os reflexos primitivos (busca, sucção, preensão palmar, Moro) estão ativos e são sinais saudáveis do sistema nervoso.",
+      "O campo visual é de aproximadamente 20 a 30 cm — a distância perfeita para enxergar seu rosto durante a amamentação.",
+      "Contato pele a pele (método canguru) regula temperatura, frequência cardíaca e fortalece o vínculo."
+    ]
+  },
+  {
+    "id": "fase-2",
+    "order": 2,
+    "name": "Despertar Social",
+    "ageRange": "1 – 3 meses",
+    "ageDaysMin": 31,
+    "ageDaysMax": 90,
+    "illustration": "social",
+    "summary": "Uma virada emocionante acontece nessa fase: o primeiro sorriso social, intencional, feito especialmente para você. Seu bebê começa a se comunicar com sons vogais, a seguir rostos com o olhar e a demonstrar prazer e desprazer com expressões mais claras. O controle de cabeça começa a surgir durante o tummy time.",
+    "parentInfo": [
+      "O sorriso social aparece em torno de 6 a 8 semanas e é um grande marco do desenvolvimento neurológico.",
+      "Sons vogais como 'aaah', 'eeh' são as primeiras tentativas de comunicação intencional — responda sempre, isso estimula a linguagem.",
+      "O controle de cabeça ainda é parcial: apoie sempre a nuca ao segurar o bebê.",
+      "O tummy time (tempo de barriga para baixo) é essencial nessa fase — comece com 2 a 3 minutos algumas vezes ao dia.",
+      "O bebê começa a seguir objetos em movimento com os olhos, especialmente em contraste alto (preto e branco)."
+    ]
+  },
+  {
+    "id": "fase-3",
+    "order": 3,
+    "name": "Grandes Descobertas",
+    "ageDaysMin": 91,
+    "ageDaysMax": 180,
+    "ageRange": "4 – 6 meses",
+    "illustration": "discovery",
+    "summary": "Seu bebê está se tornando um explorador. Ele começa a rolar, a alcançar objetos deliberadamente, a levar tudo à boca para explorar texturas e a sentar com apoio. O mundo ficou muito mais interessante e ele quer participar de tudo. Essa é uma fase de riqueza sensorial e motora intensa.",
+    "parentInfo": [
+      "Rolar da barriga para as costas e vice-versa é um marco motor central dessa fase.",
+      "A boca é o principal instrumento de exploração — ofereça objetos seguros de diferentes texturas.",
+      "Sentar com apoio surge por volta dos 5-6 meses; sentar sem apoio ainda não é esperado.",
+      "A coordenação olho-mão evolui rapidamente: o bebê alcança e agarra objetos com intenção.",
+      "Introdução de sons consonantais (bá, má, pá) começa a aparecer no final dessa fase."
+    ]
+  },
+  {
+    "id": "fase-4",
+    "order": 4,
+    "name": "Autonomia em Construção",
+    "ageDaysMin": 181,
+    "ageDaysMax": 270,
+    "ageRange": "7 – 9 meses",
+    "illustration": "autonomy",
+    "summary": "Seu bebê está conquistando o espaço ao redor. Sentar firme sem apoio, engatinhar, transferir objetos entre as mãos, bater palmas — cada semana traz uma novidade. As primeiras sílabas com intenção aparecem, e o bebê começa a compreender palavras simples do dia a dia. A ansiedade de separação também é esperada nessa fase.",
+    "parentInfo": [
+      "Engatinhar é uma habilidade altamente variável — alguns bebês preferem outras formas de locomoção, como arrastar ou 'andar' de bunda.",
+      "A ansiedade de separação (choro ao ver estranhos ou ao se afastar do cuidador) é developmentally appropriate e deve ser acolhida.",
+      "Primeiras sílabas com intenção: 'mamã', 'papá', 'babá' — mesmo que sem significado claro ainda.",
+      "A pinça digital imatura começa a surgir — o bebê tenta pegar objetos pequenos com mais precisão.",
+      "Dar palmas, esconder o rosto (peek-a-boo) e buscar objetos escondidos são sinais do desenvolvimento cognitivo."
+    ]
+  },
+  {
+    "id": "fase-5",
+    "order": 5,
+    "name": "Primeiros Passos e Palavras",
+    "ageDaysMin": 271,
+    "ageDaysMax": 365,
+    "ageRange": "10 – 12 meses",
+    "illustration": "walking",
+    "summary": "Esta é uma fase de grandes realizações: o bebê se apoia para levantar, dá os primeiros passos com suporte e logo pode dar os primeiros passos independentes. As primeiras palavras com intenção real chegam. A comunicação fica mais rica, a personalidade mais evidente, e o desejo de independência mais claro — ao lado da necessidade constante de base segura.",
+    "parentInfo": [
+      "Os primeiros passos independentes ocorrem entre 9 e 15 meses — essa variação é completamente normal.",
+      "Palavras com significado real (mesmo que pronúncia imperfeita) como 'água', 'não', 'tchau' são esperadas.",
+      "O bebê aponta para pedir e para compartilhar — este gesto é um preditor importante do desenvolvimento da linguagem.",
+      "Entende instruções simples como 'vem cá', 'não pode', 'bate palmas'.",
+      "A pinça digital madura (polegar + indicador) surge e permite pegar pequenos pedaços de alimento."
+    ]
+  },
+  {
+    "id": "fase-6",
+    "order": 6,
+    "name": "Do Bebê à Criança",
+    "ageDaysMin": 366,
+    "ageDaysMax": 730,
+    "ageRange": "1 – 2 anos",
+    "illustration": "toddler",
+    "summary": "Uma transformação impressionante acontece nessa fase. A criança passa de bebê para criança pequena: a marcha fica livre e estável, a linguagem explode com novas palavras a cada semana, e a autonomia se manifesta em cada tentativa de fazer as coisas sozinha. É a fase do 'eu mesmo!' — e cada conquista merece ser celebrada com calma e presença.",
+    "parentInfo": [
+      "A explosão de vocabulário acontece tipicamente entre 18 e 24 meses — algumas crianças chegam a aprender 5 a 10 palavras novas por semana.",
+      "Frases de 2 palavras ('mamã água', 'quer biscoito') aparecem entre 18 e 24 meses.",
+      "Birras são esperadas e saudáveis — são expressões de frustração de uma criança que quer muito mais do que consegue fazer.",
+      "Jogos simbólicos (brincar de faz de conta) surgem e são essenciais para o desenvolvimento cognitivo e emocional.",
+      "A marcha livre traz novas descobertas — quedas frequentes são normais enquanto o equilíbrio se consolida."
+    ]
+  }
+]

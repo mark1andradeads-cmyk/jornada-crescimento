@@ -1,0 +1,72 @@
+[
+  {
+    "id": "al1-1", "phaseId": "fase-1", "type": "attention",
+    "title": "Quando conversar com um profissional",
+    "text": "Se o bebê não reage a sons altos, não acalma com colo ou voz familiar, ou apresenta rigidez muscular acentuada, vale uma conversa com o pediatra. Não como alarme — como cuidado."
+  },
+  {
+    "id": "al1-2", "phaseId": "fase-1", "type": "avoid",
+    "title": "O que evitar nessa fase",
+    "text": "Evite deixar o bebê em posição semirreclinada por longos períodos (como no carrinho sem pausa). Posições variadas são essenciais. Evite também shakers muito barulhentos próximos ao ouvido."
+  },
+  {
+    "id": "al1-3", "phaseId": "fase-1", "type": "attention",
+    "title": "Atenção ao tom muscular",
+    "text": "Um bebê que parece muito 'mole' (hipotônico) ou muito rígido merece avaliação. O tônus é uma janela para o funcionamento do sistema nervoso — e quanto mais cedo avaliado, melhor."
+  },
+  {
+    "id": "al2-1", "phaseId": "fase-2", "type": "attention",
+    "title": "Ausência do sorriso social até 3 meses",
+    "text": "Se até os 3 meses o bebê ainda não demonstrou nenhum sorriso em resposta ao seu rosto ou voz, é uma boa ideia mencionar ao pediatra na próxima consulta. Pode ser só o tempo de cada um — e vale investigar."
+  },
+  {
+    "id": "al2-2", "phaseId": "fase-2", "type": "avoid",
+    "title": "Evitar telas nessa fase",
+    "text": "A Academia Americana de Pediatria recomenda evitar telas para bebês menores de 18-24 meses (exceto videochamadas). O cérebro em desenvolvimento precisa de interação humana, não de estímulo digital."
+  },
+  {
+    "id": "al3-1", "phaseId": "fase-3", "type": "avoid",
+    "title": "Andador: por que evitar",
+    "text": "O andador tradicional (aquele com rodas) atrasa o desenvolvimento motor ao substituir o esforço natural. Também é um risco de acidentes. Existem alternativas melhores para incentivar a mobilidade."
+  },
+  {
+    "id": "al3-2", "phaseId": "fase-3", "type": "attention",
+    "title": "Quando o rolar não aparece",
+    "text": "Rolar é esperado entre 4 e 6 meses. Se aos 6 meses o bebê ainda não demonstrou nenhuma tentativa de rolar, vale uma avaliação. O tummy time consistente ajuda muito nesse desenvolvimento."
+  },
+  {
+    "id": "al3-3", "phaseId": "fase-3", "type": "avoid",
+    "title": "Evitar Jumperoo e pular-pular por longos períodos",
+    "text": "Equipamentos que sustentam o bebê em posição vertical por longos períodos sem trabalho muscular ativo podem atrasar o desenvolvimento do tônus. Use com moderação — máximo 15-20 minutos por dia."
+  },
+  {
+    "id": "al4-1", "phaseId": "fase-4", "type": "avoid",
+    "title": "Posição em 'W': o que você precisa saber",
+    "text": "Sentar com as pernas em formato de 'W' (para fora dos quadris) pode sobrecarregar articulações e atrasar o desenvolvimento do equilíbrio. Redirecione gentilmente para perna estendida ou cruzada."
+  },
+  {
+    "id": "al4-2", "phaseId": "fase-4", "type": "attention",
+    "title": "Sem engatinhar ou exploração do espaço",
+    "text": "Se até os 9 meses o bebê não demonstrou nenhuma forma de locomoção no chão — seja engatinhar, arrastar, se virar — vale uma conversa com profissional. A exploração do espaço é central para esse período."
+  },
+  {
+    "id": "al5-1", "phaseId": "fase-5", "type": "attention",
+    "title": "Sem palavras com intenção até 12 meses",
+    "text": "Aos 12 meses, espera-se ao menos 1-2 palavras com significado real (incluindo sons como 'ná-ná' para banana). Ausência de qualquer tentativa de comunicação verbal merece avaliação, sem alarmismo."
+  },
+  {
+    "id": "al5-2", "phaseId": "fase-5", "type": "avoid",
+    "title": "Evitar sapatos com solado rígido",
+    "text": "Para bebês que estão aprendendo a andar, pés descalços ou meias antiderrapantes são os melhores. O sapato rígido reduz a propriocepção e pode dificultar o desenvolvimento do arco plantar."
+  },
+  {
+    "id": "al6-1", "phaseId": "fase-6", "type": "attention",
+    "title": "Linguagem: quando verificar",
+    "text": "Aos 18 meses, espera-se ao menos 10-15 palavras com sentido. Aos 24 meses, frases de 2 palavras e cerca de 50 palavras. Se a comunicação verbal parece bem aquém disso, uma avaliação com fonoaudiólogo traz mais segurança."
+  },
+  {
+    "id": "al6-2", "phaseId": "fase-6", "type": "avoid",
+    "title": "Tempo de tela: ainda com moderação",
+    "text": "Para crianças de 1 a 2 anos, a recomendação é máximo 1 hora por dia de conteúdo de qualidade, sempre acompanhado. Telas não substituem brincadeira livre, interação humana e exploração do espaço."
+  }
+]

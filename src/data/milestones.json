@@ -1,0 +1,206 @@
+[
+  {
+    "id": "m1-1", "phaseId": "fase-1", "text": "Reage ao som de vozes familiares", "category": "social", "isKey": false,
+    "explanation": "Seu bebê reconhece a voz de quem estava perto durante a gestação — especialmente a sua. Essa é uma das primeiras formas de reconhecimento social."
+  },
+  {
+    "id": "m1-2", "phaseId": "fase-1", "text": "Apresenta reflexo de busca (vira a cabeça quando a bochecha é tocada)", "category": "sensory", "isKey": false,
+    "explanation": "O reflexo de busca é primitivo e automático — o bebê vira a cabeça em direção ao toque para encontrar o seio. Ele desaparece naturalmente por volta dos 4 meses."
+  },
+  {
+    "id": "m1-3", "phaseId": "fase-1", "text": "Apresenta reflexo de preensão palmar", "category": "motor", "isKey": false,
+    "explanation": "Quando você coloca o dedo na palma do bebê, ele fecha a mão automaticamente. É um reflexo primitivo que gradualmente se transforma em preensão voluntária."
+  },
+  {
+    "id": "m1-4", "phaseId": "fase-1", "text": "Mantém o olhar fixo em rostos próximos (20-30 cm)", "category": "cognitive", "isKey": true,
+    "explanation": "A visão do recém-nascido está adaptada exatamente para a distância do peito até o rosto da mãe durante a amamentação. Olhar nos olhos é a primeira forma de conexão visual."
+  },
+  {
+    "id": "m1-5", "phaseId": "fase-1", "text": "Comunica necessidades pelo choro (fome, desconforto, sono)", "category": "social", "isKey": true,
+    "explanation": "O choro é a principal linguagem do recém-nascido. Com o tempo, você vai aprendendo a diferenciar os tipos — e isso é completamente normal. Ninguém nasce sabendo."
+  },
+  {
+    "id": "m1-6", "phaseId": "fase-1", "text": "Relaxa com contato pele a pele", "category": "sensory", "isKey": false,
+    "explanation": "O toque regula a temperatura, a frequência cardíaca e o cortisol do bebê. O contato pele a pele é uma ferramenta poderosa para acalmar e criar vínculo."
+  },
+  {
+    "id": "m1-7", "phaseId": "fase-1", "text": "Segue brevemente um objeto em movimento com os olhos", "category": "cognitive", "isKey": false,
+    "explanation": "A capacidade de acompanhar objetos com o olhar (rastreamento visual) começa a emergir nas primeiras semanas e se desenvolve progressivamente."
+  },
+  {
+    "id": "m1-8", "phaseId": "fase-1", "text": "Apresenta tônus adequado nos membros superiores e inferiores", "category": "motor", "isKey": false,
+    "explanation": "Um tônus muscular equilibrado — nem muito flácido, nem muito rígido — é um indicador de saúde do sistema nervoso no recém-nascido."
+  },
+  {
+    "id": "m2-1", "phaseId": "fase-2", "text": "Sorriso social intencional (não reflexo)", "category": "social", "isKey": true,
+    "explanation": "Diferente do sorriso reflexo das primeiras semanas, este sorriso é uma resposta ao seu rosto e à sua voz. É o primeiro sinal real de interação social e é emocionante demais."
+  },
+  {
+    "id": "m2-2", "phaseId": "fase-2", "text": "Emite sons vogais (aaah, eeh, ooh)", "category": "social", "isKey": true,
+    "explanation": "Esses sons são as primeiras tentativas de comunicação intencional. Responda sempre — você está ensinando seu bebê que a comunicação funciona."
+  },
+  {
+    "id": "m2-3", "phaseId": "fase-2", "text": "Sustenta levemente a cabeça durante tummy time", "category": "motor", "isKey": true,
+    "explanation": "Erguer a cabeça durante o tempo de barriga exige força nos músculos do pescoço e das costas. Essa habilidade cresce a cada semana de prática."
+  },
+  {
+    "id": "m2-4", "phaseId": "fase-2", "text": "Segue rostos e objetos com o olhar em semicírculo", "category": "cognitive", "isKey": false,
+    "explanation": "O rastreamento visual evolui de movimentos bruscos para um acompanhamento mais suave e amplo. É sinal de maturação do sistema visual e da atenção."
+  },
+  {
+    "id": "m2-5", "phaseId": "fase-2", "text": "Reage com mais expressividade (interesse, estranhamento, prazer)", "category": "social", "isKey": false,
+    "explanation": "O repertório emocional vai além do choro: sorrisos, franzir a testa, olhar de curiosidade. Seu bebê está começando a 'conversar' com o mundo."
+  },
+  {
+    "id": "m2-6", "phaseId": "fase-2", "text": "Abre e fecha as mãos com mais frequência", "category": "motor", "isKey": false,
+    "explanation": "Os punhos fechados do recém-nascido vão se abrindo progressivamente — sinal de que o sistema nervoso está amadurecendo e os reflexos primitivos diminuindo."
+  },
+  {
+    "id": "m2-7", "phaseId": "fase-2", "text": "Demonstra preferência por vozes e rostos familiares", "category": "sensory", "isKey": false,
+    "explanation": "A memória está se desenvolvendo. Seu bebê já distingue as pessoas mais presentes em sua vida — e fica mais tranquilo perto delas."
+  },
+  {
+    "id": "m2-8", "phaseId": "fase-2", "text": "Acalma ao ouvir voz familiar em situações de estresse", "category": "routine", "isKey": false,
+    "explanation": "Sua voz é uma âncora de segurança. Mesmo à distância, ela já consegue regular o estado emocional do bebê."
+  },
+  {
+    "id": "m3-1", "phaseId": "fase-3", "text": "Rola de barriga para as costas", "category": "motor", "isKey": true,
+    "explanation": "Rolar é uma conquista enorme! Requer coordenação de tronco, pescoço e membros. Muitas crianças rollam primeiro para um lado — isso é normal."
+  },
+  {
+    "id": "m3-2", "phaseId": "fase-3", "text": "Alcança e agarra objetos intencionalmente", "category": "motor", "isKey": true,
+    "explanation": "A coordenação olho-mão está se consolidando. O bebê agora consegue direcionar a mão para onde quer — uma habilidade que vai crescer muito nos próximos meses."
+  },
+  {
+    "id": "m3-3", "phaseId": "fase-3", "text": "Senta com apoio por alguns minutos", "category": "motor", "isKey": false,
+    "explanation": "Sentar com apoio — de almofadas ou do cuidador — exercita os músculos do core e prepara para o sentar independente das fases seguintes."
+  },
+  {
+    "id": "m3-4", "phaseId": "fase-3", "text": "Leva objetos à boca para explorar", "category": "sensory", "isKey": false,
+    "explanation": "A boca é a ferramenta de exploração mais sofisticada do bebê nessa fase. Ofereça objetos limpos e seguros de diferentes texturas, formatos e pesos."
+  },
+  {
+    "id": "m3-5", "phaseId": "fase-3", "text": "Ri alto e expressa alegria com o corpo inteiro", "category": "social", "isKey": false,
+    "explanation": "A gargalhada é uma das expressões mais claras de bem-estar. O corpo todo participa — braços que se agitam, pernas que chutam. Um espetáculo."
+  },
+  {
+    "id": "m3-6", "phaseId": "fase-3", "text": "Reconhece o próprio nome (para e olha)", "category": "cognitive", "isKey": false,
+    "explanation": "Quando você chama o nome do bebê e ele para e olha, é sinal de que a memória auditiva e a atenção compartilhada estão se desenvolvendo."
+  },
+  {
+    "id": "m3-7", "phaseId": "fase-3", "text": "Emite sons consonantais iniciais (bá, má)", "category": "social", "isKey": false,
+    "explanation": "Os primeiros sons consonantais são o ensaio para as sílabas. O 'bá' e o 'má' são os mais fáceis porque exigem movimentos simples dos lábios."
+  },
+  {
+    "id": "m3-8", "phaseId": "fase-3", "text": "Sustenta peso nas pernas quando apoiado em pé", "category": "motor", "isKey": false,
+    "explanation": "Quando segurado em posição ereta, o bebê começa a sustentar o próprio peso — um precursor do levantar e do caminhar que vem mais adiante."
+  },
+  {
+    "id": "m3-9", "phaseId": "fase-3", "text": "Controle de cabeça completo e estável", "category": "motor", "isKey": false,
+    "explanation": "Por volta dos 4 meses, a maioria dos bebês já tem controle total da cabeça. Um grande alívio para o cuidador — e uma base para todas as habilidades motoras futuras."
+  },
+  {
+    "id": "m4-1", "phaseId": "fase-4", "text": "Senta sem apoio por períodos crescentes", "category": "motor", "isKey": true,
+    "explanation": "Sentar de forma independente libera as mãos para explorar. É um marco motor central que muda completamente a perspectiva do bebê sobre o mundo."
+  },
+  {
+    "id": "m4-2", "phaseId": "fase-4", "text": "Engatinha ou encontra sua forma de locomoção", "category": "motor", "isKey": true,
+    "explanation": "Engatinhar é uma habilidade variável — alguns bebês preferem arrastar, outros se locomovem de outras formas. O importante é a exploração independente do espaço."
+  },
+  {
+    "id": "m4-3", "phaseId": "fase-4", "text": "Emite sílabas com intenção (mamã, papá, babá)", "category": "social", "isKey": true,
+    "explanation": "Mesmo que o bebê ainda não associe 'mamã' à mãe de forma consistente, a repetição de sílabas com intenção comunicativa é um marco importantíssimo."
+  },
+  {
+    "id": "m4-4", "phaseId": "fase-4", "text": "Transfere objetos de uma mão para a outra", "category": "motor", "isKey": false,
+    "explanation": "Essa habilidade exige coordenação bilateral — as duas mãos trabalhando juntas. É a base para tarefas futuras como recortar, amarrar e escrever."
+  },
+  {
+    "id": "m4-5", "phaseId": "fase-4", "text": "Busca um objeto escondido parcialmente visível", "category": "cognitive", "isKey": false,
+    "explanation": "Quando o bebê procura um brinquedo que foi parcialmente escondido, ele demonstra o início da compreensão de que objetos existem mesmo fora do campo visual."
+  },
+  {
+    "id": "m4-6", "phaseId": "fase-4", "text": "Demonstra ansiedade de separação", "category": "social", "isKey": false,
+    "explanation": "O choro ao se afastar da pessoa de referência é sinal de um vínculo seguro e de desenvolvimento emocional saudável. Deve ser acolhido, não ignorado."
+  },
+  {
+    "id": "m4-7", "phaseId": "fase-4", "text": "Bate palmas quando estimulado", "category": "motor", "isKey": false,
+    "explanation": "Bater palmas exige coordenação bilateral e imitação — dois grandes avanços cognitivos e motores que acontecem de forma bastante espontânea nessa fase."
+  },
+  {
+    "id": "m4-8", "phaseId": "fase-4", "text": "Puxa para se colocar em pé com apoio", "category": "motor", "isKey": false,
+    "explanation": "Usar os braços e pernas para se levantar a partir do chão ou de um móvel é um precursor dos primeiros passos."
+  },
+  {
+    "id": "m4-9", "phaseId": "fase-4", "text": "Responde ao 'não' com pausa ou hesitação", "category": "cognitive", "isKey": false,
+    "explanation": "Compreender o 'não' não significa obediência — significa que o bebê está processando o significado comunicativo das palavras. É um avanço cognitivo real."
+  },
+  {
+    "id": "m5-1", "phaseId": "fase-5", "text": "Dá os primeiros passos independentes", "category": "motor", "isKey": true,
+    "explanation": "Os primeiros passos são um dos marcos mais celebrados! Lembre-se: acontecem entre 9 e 15 meses — uma janela ampla e completamente normal."
+  },
+  {
+    "id": "m5-2", "phaseId": "fase-5", "text": "Usa 1 a 3 palavras com significado real", "category": "social", "isKey": true,
+    "explanation": "Palavras com intenção — mesmo com pronúncia imperfeita — marcam a transição para a comunicação verbal funcional. É um momento emocionante."
+  },
+  {
+    "id": "m5-3", "phaseId": "fase-5", "text": "Aponta para objetos e pessoas para compartilhar atenção", "category": "social", "isKey": true,
+    "explanation": "Apontar é mais do que pedir — é compartilhar a experiência com você. 'Olha, mamãe!' É um dos preditores mais importantes do desenvolvimento da linguagem."
+  },
+  {
+    "id": "m5-4", "phaseId": "fase-5", "text": "Pinça digital madura (polegar + indicador)", "category": "motor", "isKey": false,
+    "explanation": "A pinça fina permite pegar objetos minúsculos. É um marco motor de alta precisão que reflete a maturação do sistema nervoso."
+  },
+  {
+    "id": "m5-5", "phaseId": "fase-5", "text": "Entende instruções simples ('vem cá', 'bate palmas')", "category": "cognitive", "isKey": false,
+    "explanation": "A compreensão precede a fala. Seu bebê entende muito mais do que consegue dizer — algo que é ao mesmo tempo incrível e importante de lembrar."
+  },
+  {
+    "id": "m5-6", "phaseId": "fase-5", "text": "Imita ações e gestos observados", "category": "cognitive", "isKey": false,
+    "explanation": "Imitar é uma das ferramentas de aprendizagem mais poderosas da espécie humana. Quando seu bebê te imita, ele está aprendendo como o mundo funciona."
+  },
+  {
+    "id": "m5-7", "phaseId": "fase-5", "text": "Anda com suporte lateral (móveis ou mão)", "category": "motor", "isKey": false,
+    "explanation": "Andar de lado usando móveis como apoio — chamado de 'cruise' — é a preparação natural para os primeiros passos independentes."
+  },
+  {
+    "id": "m5-8", "phaseId": "fase-5", "text": "Agita, bate e explora objetos para produzir sons", "category": "sensory", "isKey": false,
+    "explanation": "A exploração causa-efeito está a todo vapor — 'se eu faço isso, aquilo acontece'. É o fundamento do pensamento científico e da resolução de problemas."
+  },
+  {
+    "id": "m6-1", "phaseId": "fase-6", "text": "Marcha livre e estável", "category": "motor", "isKey": true,
+    "explanation": "Andar com segurança e equilíbrio crescentes marca a transição para a criança pequenininha. Quedas frequentes ainda são normais até os 18 meses."
+  },
+  {
+    "id": "m6-2", "phaseId": "fase-6", "text": "Vocabulário de 10 a 50 palavras (18-24 meses)", "category": "social", "isKey": true,
+    "explanation": "A explosão de vocabulário é gradual e variável. Algumas crianças acumulam palavras devagar e depois explodem; outras crescem de forma mais linear."
+  },
+  {
+    "id": "m6-3", "phaseId": "fase-6", "text": "Combina 2 palavras em frases simples", "category": "social", "isKey": true,
+    "explanation": "'Mamã agua', 'mais biscoito', 'cadê papá' — essas combinações marcam o início da gramática. É um dos marcos mais importantes da linguagem."
+  },
+  {
+    "id": "m6-4", "phaseId": "fase-6", "text": "Jogo simbólico (imitar ações do cotidiano em brinquedos)", "category": "cognitive", "isKey": true,
+    "explanation": "Fingir dar comida para um ursinho ou 'falar ao telefone' com um bloco são sinais do faz de conta — a base do pensamento imaginativo e da empatia."
+  },
+  {
+    "id": "m6-5", "phaseId": "fase-6", "text": "Corre, sobe e desce escadas com apoio", "category": "motor", "isKey": false,
+    "explanation": "A mobilidade fica cada vez mais rica. Correr, subir e descer são conquistas motoras que exigem equilíbrio, força e planejamento do movimento."
+  },
+  {
+    "id": "m6-6", "phaseId": "fase-6", "text": "Usa objetos com função correta (colher, escova)", "category": "cognitive", "isKey": false,
+    "explanation": "Compreender para que serve cada objeto e tentar usá-los é sinal de memória funcional e de imitação mais sofisticada."
+  },
+  {
+    "id": "m6-7", "phaseId": "fase-6", "text": "Demonstra empatia básica (consola alguém triste)", "category": "social", "isKey": false,
+    "explanation": "Oferecer um brinquedo para alguém que está chorando é um dos primeiros gestos empáticos — um sinal de desenvolvimento emocional sofisticado para a idade."
+  },
+  {
+    "id": "m6-8", "phaseId": "fase-6", "text": "Participa de rotinas com previsibilidade (hora do banho, dormir)", "category": "routine", "isKey": false,
+    "explanation": "Antecipar e participar das rotinas demonstra memória de trabalho, regulação emocional e senso de segurança no ambiente."
+  },
+  {
+    "id": "m6-9", "phaseId": "fase-6", "text": "Empilha 3 ou mais blocos", "category": "motor", "isKey": false,
+    "explanation": "Empilhar exige coordenação motora fina, paciência e percepção espacial — uma combinação complexa que vai evoluindo ao longo dos meses."
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "term": "Tummy Time",
+    "definition": "Tempo em que o bebê permanece acordado e supervisionado em posição de bruços (de barriga para baixo). É fundamental para o desenvolvimento dos músculos do pescoço, ombros e tronco, além de prevenir a plagiocefalia posicional. Deve começar já nas primeiras semanas de vida, em pequenas doses.",
+    "relatedTerms": ["Tônus muscular", "Marco do desenvolvimento", "Marcha livre"]
+  },
+  {
+    "term": "Marco do desenvolvimento",
+    "definition": "Habilidade ou comportamento que a maioria das crianças adquire dentro de uma determinada faixa etária. Marcos são ferramentas de acompanhamento, não metas rígidas — cada criança tem seu próprio ritmo dentro de janelas esperadas. Incluem marcos motores, cognitivos, sociais, de linguagem e sensoriais.",
+    "relatedTerms": ["Integração sensorial", "Coordenação bilateral", "Permanência de objeto"]
+  },
+  {
+    "term": "Reflexo de busca",
+    "definition": "Reflexo primitivo presente ao nascimento: quando a bochecha ou canto da boca do bebê é tocada, ele vira a cabeça em direção ao toque, abrindo a boca. Tem função de alimentação e desaparece naturalmente entre 3 e 4 meses, substituído por busca voluntária.",
+    "relatedTerms": ["Pinça digital", "Tônus muscular"]
+  },
+  {
+    "term": "Integração sensorial",
+    "definition": "Processo neurológico pelo qual o cérebro organiza informações dos sentidos (tato, propriocepção, vestibular, visão, audição, paladar, olfato) para gerar respostas adaptativas. Uma integração sensorial eficiente é a base para a aprendizagem, a atenção e a regulação emocional.",
+    "relatedTerms": ["Tônus muscular", "Coordenação bilateral", "Marco do desenvolvimento"]
+  },
+  {
+    "term": "Pinça digital",
+    "definition": "Habilidade motora fina de pegar objetos pequenos usando o polegar e o indicador (pinça superior) ou o polegar e os outros dedos. A pinça imatura (rake) aparece por volta dos 7-8 meses; a pinça madura (polegar + indicador puro) surge em torno dos 9-12 meses.",
+    "relatedTerms": ["Coordenação bilateral", "Linha média", "Tônus muscular"]
+  },
+  {
+    "term": "Coordenação bilateral",
+    "definition": "Capacidade de usar as duas mãos de forma coordenada para realizar uma tarefa. Divide-se em simétrica (bater palmas) e alternada (engatinhar, pedalar). Essa habilidade é base para escrita, recorte, vestir-se e inúmeras outras tarefas do cotidiano.",
+    "relatedTerms": ["Linha média", "Pinça digital", "Integração sensorial"]
+  },
+  {
+    "term": "Permanência de objeto",
+    "definition": "Compreensão cognitiva de que objetos e pessoas existem mesmo quando fora do campo visual. Começa a surgir por volta dos 4-6 meses e se consolida entre 8 e 12 meses. É a base da ansiedade de separação, dos jogos de esconder e de toda a memória de trabalho.",
+    "relatedTerms": ["Marco do desenvolvimento", "Integração sensorial"]
+  },
+  {
+    "term": "Linha média",
+    "definition": "Eixo imaginário vertical que divide o corpo em dois lados iguais. Cruzar a linha média — levar a mão direita para o lado esquerdo do corpo — é um marco motor e cognitivo essencial, base para leitura, escrita e coordenação bilateral.",
+    "relatedTerms": ["Coordenação bilateral", "Integração sensorial", "Pinça digital"]
+  },
+  {
+    "term": "Tônus muscular",
+    "definition": "Nível basal de tensão nos músculos em repouso. Tônus adequado permite a criança manter posturas e realizar movimentos com eficiência. Hipotonia (tônus baixo) e hipertonia (tônus elevado) podem impactar o desenvolvimento motor e merecem avaliação especializada.",
+    "relatedTerms": ["Integração sensorial", "Tummy Time", "Marcha livre"]
+  },
+  {
+    "term": "Movimento simétrico",
+    "definition": "Movimento em que os dois lados do corpo fazem a mesma ação ao mesmo tempo (ex: bater palmas, saltar). É uma das primeiras formas de coordenação bilateral e surge antes dos movimentos alternados.",
+    "relatedTerms": ["Coordenação bilateral", "Linha média"]
+  },
+  {
+    "term": "Engatinhar",
+    "definition": "Forma de locomoção na qual o bebê se apoia em mãos e joelhos e se move alternando braço direito + joelho esquerdo e vice-versa. Ativa a coordenação cruzada, fortalece o tronco e estimula conexões neurológicas importantes. Não é obrigatório, mas muito benéfico.",
+    "relatedTerms": ["Coordenação bilateral", "Tônus muscular", "Marcha livre"]
+  },
+  {
+    "term": "Marcha livre",
+    "definition": "Capacidade de caminhar de forma independente sem apoio externo. Esperada entre 9 e 15 meses — uma janela ampla e normal. A marcha madura, com equilíbrio e padrão de calcanhar, se consolida ao longo do segundo e terceiro ano de vida.",
+    "relatedTerms": ["Tônus muscular", "Engatinhar", "Tummy Time"]
+  },
+  {
+    "term": "Propriocepção",
+    "definition": "Sentido que informa ao cérebro sobre a posição e o movimento do próprio corpo no espaço, sem necessidade de olhar. É processado por receptores nos músculos, tendões e articulações. Base para equilíbrio, planejamento motor e regulação sensorial.",
+    "relatedTerms": ["Integração sensorial", "Tônus muscular", "Engatinhar"]
+  },
+  {
+    "term": "Atenção compartilhada",
+    "definition": "Capacidade de compartilhar o foco de atenção com outra pessoa em relação a um objeto ou evento externo — o bebê olha para um objeto, olha para você, e volta a olhar para o objeto. É um precursor crítico da linguagem e da cognição social.",
+    "relatedTerms": ["Permanência de objeto", "Marco do desenvolvimento"]
+  }
+]

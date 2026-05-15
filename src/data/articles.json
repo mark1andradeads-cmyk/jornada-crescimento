@@ -1,0 +1,90 @@
+[
+  {
+    "id": "art-1",
+    "title": "Tummy Time: o guia completo para cada fase",
+    "category": "Desenvolvimento Motor",
+    "ageMin": 0,
+    "ageMax": 6,
+    "readTime": 6,
+    "heroColor": "brand-primary",
+    "isPremium": false,
+    "content": "## Por que o Tummy Time importa\n\nO tempo de barriga para baixo não é só um exercício — é o começo de toda a trajetória motora do seu bebê. Nessa posição, o bebê trabalha os músculos do pescoço, dos ombros, das costas e do abdômen, construindo a base para rolar, sentar, engatinhar e caminhar.\n\n## Como começar\n\nNas primeiras semanas, o tummy time pode ser feito no seu colo, com o bebê deitado de bruços sobre a sua barriga ou colo. Isso é mais confortável para bebês com pouco controle de cabeça e cria uma associação positiva com a posição.\n\nPor volta de 2-4 semanas, passe para uma superfície firme — um tapete no chão ou uma manta dobrada. Comece com 1-2 minutos, 2-3 vezes ao dia.\n\n## O que fazer durante o tummy time\n\nDeite-se no nível do bebê. Coloque um espelho inquebrável na frente dele — o próprio rosto é o estímulo mais atraente. Coloque brinquedos coloridos no campo visual. Cante, converse, nomeie o que você vê.\n\n## Quando o bebê chora\n\nChoro durante o tummy time é comum, especialmente no início. Não precisa interromper imediatamente — consolide os esforços, tente estimular com sua voz. Se o choro for intenso, dê uma pausa e tente novamente em breve. O objetivo é associação positiva, não tortura.\n\n## Progressão por fase\n\n**0-1 mês:** no colo, 1-2 min\n**2-3 meses:** no chão, 5-10 min por sessão\n**4-6 meses:** 20-30 min distribuídos no dia\n**6+ meses:** contínuo durante o tempo acordado de barriga\n\n> \"Cada minuto de tummy time é um investimento na independência motora do seu bebê.\"\n\n## Sinais de progresso\n\n- Levanta a cabeça por segundos (1-2 meses)\n- Sustenta a cabeça a 45° (2-3 meses)\n- Apoia nos antebraços, cabeça a 90° (4 meses)\n- Apoia nas mãos estendidas, olha ao redor (5-6 meses)"
+  },
+  {
+    "id": "art-2",
+    "title": "O banho como experiência sensorial e vínculo",
+    "category": "Estimulação Sensorial",
+    "ageMin": 0,
+    "ageMax": 12,
+    "readTime": 4,
+    "heroColor": "brand-tertiary",
+    "isPremium": false,
+    "content": "## Muito além da higiene\n\nO banho é um dos momentos mais ricos do dia para o desenvolvimento sensorial do bebê. A água, a temperatura, o sabão, a toalha — cada elemento é uma experiência tátil que alimenta o sistema nervoso em formação.\n\n## A temperatura como estímulo\n\nA água morna (não quente) cria uma sensação de acolhimento e segurança. Você pode variar levemente a temperatura ao longo do banho — sempre com cuidado — para oferecer experiências diferentes.\n\n## Narrar o que você faz\n\nFale sobre o que está fazendo. 'Agora vou lavar seu bracinho. Está quente? Está sentindo a água? Agora a toalinha.' Essa narração é um banho de linguagem simultâneo ao banho de água.\n\n## Texturas e materiais\n\nDiferentes texturas de esponja ou flanela, toalhas com diferentes felpudos, o contraste entre estar na água e ser secado — tudo isso enriquece o repertório sensorial.\n\n## Depois do banho\n\nA massagem pós-banho, com óleo vegetal morno, é um complemento poderoso. Movimentos circulares nos pezinhos, nas mãos, na barriga (no sentido horário) e nas costas estimulam a circulação, o tônus e o vínculo.\n\n> \"O banho feito com atenção plena é um ritual de presença.\""
+  },
+  {
+    "id": "art-3",
+    "title": "Posicionamento correto: como carregar e posicionar seu bebê",
+    "category": "Segurança e Cuidados",
+    "ageMin": 0,
+    "ageMax": 6,
+    "readTime": 5,
+    "heroColor": "brand-secondary",
+    "isPremium": false,
+    "content": "## A importância do posicionamento\n\nA forma como seu bebê é posicionado durante as primeiras semanas e meses influencia diretamente o desenvolvimento do tônus muscular, da visão, da forma da cabeça e do sistema digestivo.\n\n## Posição no colo\n\nO bebê deve ser sempre suportado no pescoço e na cabeça quando erguido. A posição mais adequada para o colo varia com a fase:\n- **0-3 meses:** colo na horizontal, cabeça apoiada\n- **3+ meses:** colo mais vertical, com apoio no tronco\n\n## Posição no carrinho e bebê-conforto\n\nO bebê-conforto e o carrinho devem ser usados em posição reclinada nas primeiras semanas. A posição sentada (que o carrinho permite depois) deve respeitar o controle de tronco do bebê — não force antes do tempo.\n\n## Bebê no colo 'jogado' para frente\n\nCarregar o bebê com a barriga pressionada contra o ombro de quem carrega (posição de arrotar) é ótima para gases — e também dá ao bebê uma perspectiva visual do ambiente.\n\n## O que evitar\n\nEvite deixar o bebê muito tempo em equipamentos que comprimem o tronco ou fixam a cabeça numa mesma posição. Posições variadas são essenciais para o desenvolvimento equilíbrado.\n\n> \"Cada posição que você escolhe para o bebê é uma oportunidade de desenvolvimento.\""
+  },
+  {
+    "id": "art-4",
+    "title": "Como organizar o ambiente em casa para estimular o desenvolvimento",
+    "category": "Ambiente e Estimulação",
+    "ageMin": 0,
+    "ageMax": 12,
+    "readTime": 5,
+    "heroColor": "brand-support",
+    "isPremium": false,
+    "content": "## O ambiente como terceiro educador\n\nO ambiente físico onde seu bebê passa o dia é um educador silencioso. A forma como você organiza o espaço envia mensagens constantes ao sistema nervoso em desenvolvimento.\n\n## Para bebês de 0-3 meses\n\nPriorize um ambiente tranquilo, com iluminação suave (evite luz direta no rosto), sons suaves e previsíveis. Ao lado do móbile, contrastes visuais (preto e branco) no berço ou no tapete são ótimos estímulos.\n\n## Para bebês de 4-6 meses\n\nO chão começa a ser o melhor espaço. Um tatame ou colchonete firme — não macio demais — oferece a superfície ideal para tummy time, rolar e exploração.\n\n## Para bebês de 7-12 meses\n\nCrie corredores seguros para engatinhar. Remova obstáculos baixos, cubra tomadas, prenda móveis que possam cair. O espaço seguro é o espaço de liberdade.\n\n## O que não precisa\n\nNão é necessário nenhum brinquedo eletrônico, nenhuma tela, nenhum produto caro. Potes plásticos, colheres de pau, panos de diferentes texturas são mais ricos do que a maioria dos brinquedos industrializados.\n\n> \"O melhor brinquedo ainda é um ambiente seguro e um cuidador presente.\""
+  },
+  {
+    "id": "art-5",
+    "title": "Andador: o que a ciência diz (e por que evitar)",
+    "category": "Mitos e Evidências",
+    "ageMin": 6,
+    "ageMax": 12,
+    "readTime": 4,
+    "heroColor": "brand-tertiary",
+    "isPremium": false,
+    "content": "## O que é o andador tradicional\n\nO andador tradicional — aquele com rodas e assento suspenso — é um dos produtos mais populares entre famílias de bebês. E um dos que a ciência mais claramente recomenda evitar.\n\n## Por que evitar\n\n**1. Atrasa o desenvolvimento motor.** O andador substitui o esforço natural de aprender a se equilibrar. O bebê anda sem precisar controlar o tronco ou o equilíbrio, pulando etapas essenciais.\n\n**2. É um risco de acidente.** A velocidade que o andador permite é muito maior do que o bebê consegue antecipar e controlar. Quedas de escadas e colisões são frequentes.\n\n**3. Interfere no padrão de marcha.** Bebês em andadores desenvolvem o hábito de andar na ponta dos pés, o que pode dificultar o padrão de marcha calcanhar-ponta que vem depois.\n\n## Alternativas\n\n- Espaço livre e seguro no chão\n- Móveis baixos para se apoiar (cruzar a sala segurando na estante)\n- Andador de empurrar (aquele que o bebê empurra à frente, não senta nele)\n- Sua mão ou um único dedo como suporte\n\n> \"Andar é uma habilidade que o bebê aprende quando está pronto — e o melhor suporte é o ambiente certo, não um equipamento.\""
+  },
+  {
+    "id": "art-6",
+    "title": "Posição em W: entenda o impacto no desenvolvimento",
+    "category": "Desenvolvimento Motor",
+    "ageMin": 7,
+    "ageMax": 24,
+    "readTime": 4,
+    "heroColor": "brand-primary",
+    "isPremium": false,
+    "content": "## O que é a posição em W\n\nA posição em W é quando a criança senta com as pernas abertas para os lados dos quadris, formando a letra W vista de cima. É uma posição que muitas crianças adotam espontaneamente por ser estável e não exigir esforço de equilíbrio.\n\n## O problema\n\nJustamente porque dispensa o equilíbrio, a posição em W não desenvolve o controle de tronco e o equilíbrio pélvico necessários. A longo prazo, pode sobrecarregar joelhos e quadris, além de inibir a rotação de tronco necessária para cruzar a linha média.\n\n## Como redirecionar\n\nNão há urgência, mas vale redirecionar gentilmente. Alternativas:\n- Pernas cruzadas na frente (estilo yoga)\n- Pernas estendidas para frente ou para um lado\n- Sentar em um pequeno banco baixo\n\n## Quando se preocupar\n\nSe a criança quase sempre prefere essa posição e tem dificuldade em sentar de outras formas, vale uma avaliação com terapeuta ocupacional ou fisioterapeuta.\n\n> \"Uma posição mais difícil é uma posição que desenvolve mais.\""
+  },
+  {
+    "id": "art-7",
+    "title": "Cada criança tem seu tempo: desmistificando os marcos",
+    "category": "Mitos e Evidências",
+    "ageMin": 0,
+    "ageMax": 24,
+    "readTime": 5,
+    "heroColor": "brand-support",
+    "isPremium": false,
+    "content": "## O que são janelas de desenvolvimento\n\nMarcos de desenvolvimento não são datas fixas — são janelas amplas dentro das quais a maioria das crianças adquire determinada habilidade. Andar, por exemplo, tem uma janela de 9 a 15 meses. Uma criança que dá os primeiros passos aos 14 meses está completamente dentro do esperado.\n\n## Por que existem variações\n\nO desenvolvimento é influenciado por múltiplos fatores: genética, temperamento, experiências motoras, oportunidades de exploração, saúde, nutrição, contexto social. Não é uma corrida — é uma caminhada com percursos diferentes.\n\n## O perigo da comparação\n\nComparar seu bebê com primos, filhos de amigos ou bebês de grupos de WhatsApp gera ansiedade sem informação. O que importa é a trajetória individual — está avançando? Tem oportunidades de exploração? Está saudável?\n\n## Quando buscar profissional\n\nBuscar avaliação não é alarme — é cuidado. Se algo te preocupa, ou se percebe que o desenvolvimento está muito aquém das janelas esperadas, uma consulta com pediatra, TO ou fisioterapeuta traz clareza e tranquilidade.\n\n> \"Seu bebê está se desenvolvendo no ritmo dele. E você está fazendo certo ao acompanhar com atenção.\""
+  },
+  {
+    "id": "art-8",
+    "title": "O papel da família estendida no desenvolvimento infantil",
+    "category": "Família e Apoio",
+    "ageMin": 0,
+    "ageMax": 24,
+    "readTime": 4,
+    "heroColor": "brand-secondary",
+    "isPremium": true,
+    "content": "## Além do núcleo familiar\n\nAvós, tios, padrinhos, vizinhos próximos — a rede de apoio ao redor de uma criança pequena tem impacto direto em seu desenvolvimento social e emocional. A teoria da 'aldeia' tem base científica.\n\n## O que a pesquisa mostra\n\nCrianças criadas com múltiplos cuidadores consistentes desenvolvem maior flexibilidade social, mais habilidades de regulação emocional e repertórios de linguagem mais amplos — exposição a diferentes formas de falar é enriquecedora.\n\n## Como engajar a família\n\nCompartilhe o que você aprendeu sobre o desenvolvimento. Explique a importância do tummy time, do contato visual, da conversa. Convide a família a participar com atividades — mas respeite os seus limites como cuidadora principal.\n\n## Limites importantes\n\nNém toda presença de familiar é estimulante. Avós que insistem em práticas ultrapassadas (andador, almofada no berço, mel antes de 1 ano) precisam de conversa gentil mas firme. Você é a referência.\n\n> \"Criar uma criança é, literalmente, um trabalho coletivo.\""
+  }
+]

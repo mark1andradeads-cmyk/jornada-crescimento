@@ -1,0 +1,152 @@
+[
+  {
+    "ageRange": "0 a 1 mês",
+    "ageMin": 0,
+    "ageMax": 30,
+    "signs": [
+      {
+        "id": "ws-1-1",
+        "title": "Não reage a sons altos",
+        "text": "Se o bebê não apresenta nenhuma reação (sobressalto, abertura de olhos, choro) em resposta a sons altos próximos, vale comentar com o pediatra. Pode ser apenas características individuais, mas a audição merece atenção desde cedo.",
+        "action": "Mencionar ao pediatra na próxima consulta"
+      },
+      {
+        "id": "ws-1-2",
+        "title": "Tônus muito flácido ou muito rígido",
+        "text": "Um bebê que parece 'boneco de pano' ao ser segurado, ou ao contrário, que mantém os membros muito rígidos e arqueados, merece avaliação. O tônus adequado varia, mas extremos chamam atenção.",
+        "action": "Consultar pediatra para avaliação do tônus"
+      },
+      {
+        "id": "ws-1-3",
+        "title": "Dificuldade persistente na sucção",
+        "text": "Se a amamentação é muito difícil mesmo com suporte adequado, ou o bebê parece cansar muito rapidamente, pode haver questões de tônus oral que merecem avaliação de fonoaudióloga especializada.",
+        "action": "Buscar apoio de consultora de amamentação ou fonoaudióloga"
+      }
+    ]
+  },
+  {
+    "ageRange": "1 a 3 meses",
+    "ageMin": 31,
+    "ageMax": 90,
+    "signs": [
+      {
+        "id": "ws-2-1",
+        "title": "Ausência de sorriso social até 3 meses",
+        "text": "O sorriso social em resposta ao seu rosto e voz é esperado por volta de 6 a 8 semanas. Se aos 3 meses não há nenhum sorriso responsivo, vale mencionar ao pediatra.",
+        "action": "Relatar ao pediatra na consulta de 3 meses"
+      },
+      {
+        "id": "ws-2-2",
+        "title": "Não acompanha objetos com o olhar",
+        "text": "Por volta de 2-3 meses, o bebê deve conseguir seguir lentamente um objeto ou rosto em movimento com os olhos. Dificuldade consistente nesse rastreamento visual merece avaliação.",
+        "action": "Testar com objeto em movimento a 30 cm e mencionar ao pediatra"
+      }
+    ]
+  },
+  {
+    "ageRange": "4 a 6 meses",
+    "ageMin": 91,
+    "ageMax": 180,
+    "signs": [
+      {
+        "id": "ws-3-1",
+        "title": "Não rola nem tenta",
+        "text": "O rolar é esperado entre 4 e 6 meses. Se aos 6 meses o bebê não mostra nenhuma tentativa — nem gira a bacia, nem vira para um lado — vale uma avaliação com fisioterapeuta ou terapeuta ocupacional infantil.",
+        "action": "Consultar fisioterapeuta pediátrico ou TO infantil"
+      },
+      {
+        "id": "ws-3-2",
+        "title": "Não alcança objetos intencionalmente",
+        "text": "Por volta dos 4-5 meses, o bebê começa a direcionar a mão para objetos de interesse. Ausência total dessa tentativa é algo a observar e mencionar.",
+        "action": "Oferecer mais oportunidades no chão e observar; mencionar ao pediatra"
+      },
+      {
+        "id": "ws-3-3",
+        "title": "Sem vocalização ou sons",
+        "text": "Gorjeios, sons vogais ('aaah', 'eeh') são esperados entre 2 e 4 meses. Um bebê muito silencioso, que não tenta comunicação vocal alguma, merece atenção.",
+        "action": "Conversar com pediatra e avaliar com fonoaudióloga"
+      }
+    ]
+  },
+  {
+    "ageRange": "7 a 9 meses",
+    "ageMin": 181,
+    "ageMax": 270,
+    "signs": [
+      {
+        "id": "ws-4-1",
+        "title": "Não senta sem apoio",
+        "text": "Sentar de forma independente é esperado entre 7 e 9 meses. Bebês que ainda precisam de muita sustentação externa para se manter sentados merecem avaliação.",
+        "action": "Consultar fisioterapeuta ou TO infantil"
+      },
+      {
+        "id": "ws-4-2",
+        "title": "Sem sílabas ou balbucio",
+        "text": "Sílabas repetidas como 'bababá', 'mamamá', 'dadada' são esperadas por volta de 6-9 meses. Ausência de qualquer balbucio merece avaliação de linguagem.",
+        "action": "Consultar fonoaudióloga especializada em linguagem infantil"
+      },
+      {
+        "id": "ws-4-3",
+        "title": "Sem interesse em pessoas ou brinquedos",
+        "text": "Um bebê que raramente demonstra interesse em pessoas, brinquedos ou no ambiente ao redor — independente de fome, sono ou desconforto — merece avaliação mais cuidadosa.",
+        "action": "Consultar pediatra e considerar avaliação de desenvolvimento"
+      }
+    ]
+  },
+  {
+    "ageRange": "10 a 12 meses",
+    "ageMin": 271,
+    "ageMax": 365,
+    "signs": [
+      {
+        "id": "ws-5-1",
+        "title": "Sem apontar ou gesticular",
+        "text": "Apontar com o dedo indicador para objetos de interesse é um marco crucial dos 9-12 meses. É um preditor do desenvolvimento da linguagem. Ausência até 12 meses merece atenção.",
+        "action": "Mencionar ao pediatra e considerar avaliação de desenvolvimento"
+      },
+      {
+        "id": "ws-5-2",
+        "title": "Sem palavras com significado",
+        "text": "Ao menos 1-2 palavras com intenção real são esperadas aos 12 meses. Isso inclui sons consistentes usados para referir algo específico ('ná-ná' para banana, por exemplo).",
+        "action": "Consultar fonoaudióloga para avaliação de linguagem"
+      },
+      {
+        "id": "ws-5-3",
+        "title": "Perda de habilidades já adquiridas",
+        "text": "Se o bebê deixou de fazer algo que fazia antes — parou de balbuciar, perdeu o interesse em contato visual, deixou de usar palavras que usava — isso é um sinal que merece avaliação rápida.",
+        "action": "Buscar avaliação pediátrica com urgência moderada"
+      }
+    ]
+  },
+  {
+    "ageRange": "1 a 2 anos",
+    "ageMin": 366,
+    "ageMax": 730,
+    "signs": [
+      {
+        "id": "ws-6-1",
+        "title": "Sem marcha independente até 18 meses",
+        "text": "Andar sem apoio é esperado até os 15 meses para a maioria das crianças, e até 18 meses ainda está dentro do esperado. Após os 18 meses sem nenhuma tentativa, uma avaliação é recomendada.",
+        "action": "Consultar fisioterapeuta pediátrico ou neuropediatra"
+      },
+      {
+        "id": "ws-6-2",
+        "title": "Menos de 10 palavras aos 18 meses",
+        "text": "Espera-se ao menos 10-15 palavras funcionais aos 18 meses. Vocabulário muito restrito — especialmente se não há tentativas de comunicação por outros meios — merece avaliação de linguagem.",
+        "action": "Consultar fonoaudióloga"
+      },
+      {
+        "id": "ws-6-3",
+        "title": "Sem frases de 2 palavras aos 24 meses",
+        "text": "Combinar 2 palavras ('mamã água', 'mais biscoito') é esperado até os 24 meses. Ausência completa nessa idade é um marcador importante que merece avaliação.",
+        "action": "Consultar fonoaudióloga com urgência"
+      },
+      {
+        "id": "ws-6-4",
+        "title": "Dificuldade extrema com mudanças de rotina",
+        "text": "Alguma resistência a mudanças é normal. Mas rigidez extrema, crises intensas e prolongadas diante de qualquer alteração na rotina podem indicar necessidade de avaliação.",
+        "action": "Consultar pediatra do desenvolvimento ou psicólogo infantil"
+      }
+    ]
+  }
+]
